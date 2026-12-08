@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">Quotex Panel</string>
+
+    <!-- Navigation -->
+    <string name="nav_panel">প্যানেল</string>
+    <string name="nav_guide">নির্দেশিকা ও সীমা</string>
+    <string name="lang_toggle_bn">বাংলা</string>
+    <string name="lang_toggle_en">EN</string>
+    <string name="cd_language_toggle">ভাষা পরিবর্তন করুন</string>
+
+    <!-- Header & Status -->
+    <string name="header_subtitle">ফ্লোটিং প্যানেল ও লোকাল টাইমার</string>
+    <string name="status_running_visible">প্যানেল চালু • টার্গেট অ্যাপ সামনে আছে</string>
+    <string name="status_running_hidden">মনিটরিং চলছে • টার্গেট অ্যাপের অপেক্ষায়</string>
+    <string name="status_running_preview">টেস্ট প্রিভিউ মোড • ওভারলে দৃশ্যমান</string>
+    <string name="status_stopped">সার্ভিস বন্ধ আছে</string>
+    <string name="status_last_foreground">সর্বশেষ ফোরগ্রাউন্ড: %1$s</string>
+    <string name="status_last_foreground_unknown">সর্বশেষ ফোরগ্রাউন্ড: শনাক্ত হচ্ছে…</string>
+
+    <!-- Permissions -->
+    <string name="section_permissions">প্রয়োজনীয় পারমিশন</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">অন্য অ্যাপের ওপর ড্র্যাগযোগ্য ফ্লোটিং প্যানেল দেখাতে এই পারমিশন দরকার।</string>
+    <string name="perm_usage_title">Usage Access</string>
+    <string name="perm_usage_desc">টার্গেট অ্যাপ সামনে এলে বা পেছনে গেলে তা শনাক্ত করতে ব্যবহৃত হয়।</string>
+    <string name="perm_notif_title">Notification (Android 13+)</string>
+    <string name="perm_notif_desc">ব্যাকগ্রাউন্ড মনিটরিং সার্ভিস সচল রাখতে নোটিফিকেশন অনুমতি প্রয়োজন।</string>
+    <string name="badge_granted">অনুমোদিত</string>
+    <string name="badge_missing">প্রয়োজন</string>
+    <string name="badge_optional">ঐচ্ছিক</string>
+    <string name="btn_grant">অনুমতি দিন</string>
+    <string name="btn_settings">সেটিংস</string>
+
+    <!-- Target Package -->
+    <string name="section_target_app">টার্গেট Package Name</string>
+    <string name="target_package_label">Quotex-এর সঠিক Package Name</string>
+    <string name="target_package_placeholder">যেমন: com.company.quotex</string>
+    <string name="target_package_helper">আপনার ফোনে থাকা Quotex অ্যাপের সঠিক package name নিশ্চিত হয়ে লিখুন। অনুমান করে বসানো হয়নি।</string>
+    <string name="target_package_error_empty">শুরু করার আগে Quotex-এর সঠিক package name লিখুন।</string>
+    <string name="target_package_error_invalid">সঠিক Android package ফরম্যাটে লিখুন (যেমন com.vendor.app, স্পেস ছাড়া)।</string>
+    <string name="btn_save_package">সংরক্ষণ</string>
+    <string name="btn_clear_package">মুছুন</string>
+    <string name="package_saved_chip">সংরক্ষিত: %1$s</string>
+
+    <!-- Timer & Overlay Options -->
+    <string name="section_overlay_options">প্যানেল সেটিংস</string>
+    <string name="option_auto_loop_title">৬০ সেকেন্ড অটো-রিপিট টাইমার</string>
+    <string name="option_auto_loop_desc">০০ সেকেন্ডে পৌঁছালে লোকাল ৬০ সেকেন্ড কাউন্টডাউন আবার শুরু হবে।</string>
+    <string name="option_preview_mode_title">টেস্ট প্রিভিউ মোড</string>
+    <string name="option_preview_mode_desc">ড্র্যাগ, কলাপ্স ও টাইমার টেস্ট করতে সব অ্যাপের ওপর প্যানেল দেখান।</string>
+    <string name="preview_card_title">ফ্লোটিং প্যানেল প্রিভিউ</string>
+    <string name="preview_card_note">শুধু লোকাল টাইমার • সর্বদা WAIT দেখায়</string>
+
+    <!-- Primary Actions -->
+    <string name="btn_start_panel">ফ্লোটিং প্যানেল চালু করুন</string>
+    <string name="btn_stop_panel">প্যানেল বন্ধ করুন</string>
+    <string name="btn_reset_timer">৬০ সেকেন্ড রিসেট</string>
+    <string name="snackbar_missing_overlay">প্রথমে Display over other apps অনুমতি দিন।</string>
+    <string name="snackbar_missing_usage">ফোরগ্রাউন্ড শনাক্ত করতে Usage Access অনুমতি দিন।</string>
+    <string name="snackbar_missing_package">একটি সঠিক package name দিন (অথবা টেস্ট প্রিভিউ মোড চালু করুন)।</string>
+    <string name="snackbar_package_saved">টার্গেট package name সংরক্ষিত হয়েছে।</string>
+    <string name="snackbar_service_started">ফ্লোটিং প্যানেল মনিটরিং চালু হয়েছে।</string>
+    <string name="snackbar_service_stopped">ফ্লোটিং প্যানেল বন্ধ করা হয়েছে।</string>
+
+    <!-- Floating Overlay Panel -->
+    <string name="overlay_title">QUOTEX PANEL</string>
+    <string name="overlay_signal_label">অবস্থা</string>
+    <string name="overlay_signal_wait">WAIT</string>
+    <string name="overlay_signal_disclaimer">লোকাল টাইমার • কোনো সিগন্যাল ইঞ্জিন নেই</string>
+    <string name="overlay_timer_label">লোকাল ৬০ সেকেন্ড কাউন্টডাউন</string>
+    <string name="overlay_target_badge">টার্গেট: %1$s</string>
+    <string name="overlay_preview_badge">প্রিভিউ মোড</string>
+    <string name="cd_drag_panel">ফ্লোটিং প্যানেল সরান</string>
+    <string name="cd_collapse_panel">প্যানেল ছোট করুন</string>
+    <string name="cd_expand_panel">প্যানেল বড় করুন</string>
+    <string name="cd_close_panel">প্যানেল বন্ধ করুন</string>
+    <string name="cd_play_pause_timer">টাইমার চালু বা বিরতি</string>
+    <string name="cd_reset_timer">৬০ সেকেন্ড টাইমার রিসেট</string>
+
+    <!-- Foreground Notification -->
+    <string name="notif_channel_name">ফ্লোটিং প্যানেল মনিটর</string>
+    <string name="notif_channel_desc">টার্গেট অ্যাপ সামনে আছে কি না তা পর্যবেক্ষণের নোটিফিকেশন।</string>
+    <string name="notif_title_active">Quotex Panel মনিটরিং চালু</string>
+    <string name="notif_text_waiting">%1$s সামনে আসার অপেক্ষায়</string>
+    <string name="notif_text_visible">%1$s-এর ওপর প্যানেল দৃশ্যমান</string>
+    <string name="notif_text_preview">টেস্ট প্রিভিউ মোড চালু আছে</string>
+    <string name="notif_action_stop">বন্ধ করুন</string>
+
+    <!-- Guide & Limitations Screen -->
+    <string name="guide_intro_title">ব্যবহারবিধি ও গুরুত্বপূর্ণ সীমাবদ্ধতা</string>
+    <string name="guide_intro_body">টার্গেট অ্যাপ ফোনের সামনে থাকলে এই অ্যাপ একটি ড্র্যাগযোগ্য ফ্লোটিং প্যানেল ও ৬০ সেকেন্ডের লোকাল টাইমার দেখায়।</string>
+    <string name="guide_steps_title">চালানোর ধাপসমূহ</string>
+    <string name="guide_step_1">১. Display over other apps পারমিশন দিন।</string>
+    <string name="guide_step_2">২. ফোরগ্রাউন্ড অ্যাপ শনাক্তের জন্য Usage Access পারমিশন দিন।</string>
+    <string name="guide_step_3">৩. Android 13+ হলে Settings থেকে Notification অনুমতি দিন।</string>
+    <string name="guide_step_4">৪. আপনার ফোনের Quotex অ্যাপের সঠিক package name লিখে Start চাপুন।</string>
+    <string name="guide_step_5">৫. Quotex খুলুন — সামনে থাকলে প্যানেল দেখাবে, বের হলে হাইড হবে।</string>
+    <string name="guide_limits_title">গুরুত্বপূর্ণ সীমাবদ্ধতা</string>
+    <string name="guide_limit_1">অনুমান করে package name বসানো হয়নি; আপনাকে নিজেই সঠিক package name লিখতে হবে।</string>
+    <string name="guide_limit_2">ফোনের ব্র্যান্ড ও Android ভার্সন অনুযায়ী Usage Access শনাক্তকরণে সামান্য বিলম্ব হতে পারে।</string>
+    <string name="guide_limit_3">৬০ সেকেন্ডের টাইমার সম্পূর্ণ লোকাল; এটি Quotex-এর সার্ভার ক্যান্ডেল টাইমের সাথে সিঙ্ক করা নয়।</string>
+    <string name="guide_limit_4">BUY/SELL সিগন্যাল ইঞ্জিন, OTC লাইভ ফিড বা ক্যান্ডেল OCR এখানে নেই — প্যানেলে নিরাপদভাবে WAIT দেখানো হয়।</string>
+    <string name="guide_limit_5">স্ক্রিন ওভারলে দিয়ে অন্য অ্যাপের সুরক্ষিত অভ্যন্তরীণ ডেটা বা লাইভ মার্কেট ফিড পাওয়া যায় না।</string>
+</resources>

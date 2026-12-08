@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">Quotex Panel</string>
+
+    <!-- Navigation -->
+    <string name="nav_panel">Panel</string>
+    <string name="nav_guide">Guide &amp; Limits</string>
+    <string name="lang_toggle_bn">বাংলা</string>
+    <string name="lang_toggle_en">EN</string>
+    <string name="cd_language_toggle">Switch language</string>
+
+    <!-- Header & Status -->
+    <string name="header_subtitle">Floating Companion &amp; Local Timer</string>
+    <string name="status_running_visible">Panel Active • Target In Foreground</string>
+    <string name="status_running_hidden">Monitoring • Waiting For Target App</string>
+    <string name="status_running_preview">Preview Mode • Overlay Visible</string>
+    <string name="status_stopped">Service Stopped</string>
+    <string name="status_last_foreground">Last foreground: %1$s</string>
+    <string name="status_last_foreground_unknown">Last foreground: Detecting…</string>
+
+    <!-- Permissions -->
+    <string name="section_permissions">Required Permissions</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required to draw the draggable floating panel above Quotex.</string>
+    <string name="perm_usage_title">Usage Access</string>
+    <string name="perm_usage_desc">Detects when your target package moves to the foreground or background.</string>
+    <string name="perm_notif_title">Notifications (Android 13+)</string>
+    <string name="perm_notif_desc">Keeps the monitoring service active with a persistent status notification.</string>
+    <string name="badge_granted">Granted</string>
+    <string name="badge_missing">Required</string>
+    <string name="badge_optional">Optional</string>
+    <string name="btn_grant">Allow</string>
+    <string name="btn_settings">Settings</string>
+
+    <!-- Target Package -->
+    <string name="section_target_app">Target Package Name</string>
+    <string name="target_package_label">Quotex Package Name</string>
+    <string name="target_package_placeholder">e.g. com.company.quotex</string>
+    <string name="target_package_helper">Enter the exact package name installed on this device. No package name is pre-guessed.</string>
+    <string name="target_package_error_empty">Please enter the exact Quotex package name before starting.</string>
+    <string name="target_package_error_invalid">Use a valid Android package format like com.vendor.appname (no spaces).</string>
+    <string name="btn_save_package">Save</string>
+    <string name="btn_clear_package">Clear</string>
+    <string name="package_saved_chip">Saved: %1$s</string>
+
+    <!-- Timer & Overlay Options -->
+    <string name="section_overlay_options">Panel Controls</string>
+    <string name="option_auto_loop_title">Auto-Repeat 60s Countdown</string>
+    <string name="option_auto_loop_desc">Automatically restart the 60-second local timer when it reaches 00.</string>
+    <string name="option_preview_mode_title">Test Preview Mode</string>
+    <string name="option_preview_mode_desc">Show the floating panel everywhere for testing drag, collapse, and timer.</string>
+    <string name="preview_card_title">Overlay Appearance Preview</string>
+    <string name="preview_card_note">Local timer only • Always shows WAIT</string>
+
+    <!-- Primary Actions -->
+    <string name="btn_start_panel">Start Floating Panel</string>
+    <string name="btn_stop_panel">Stop Floating Panel</string>
+    <string name="btn_reset_timer">Reset 60s</string>
+    <string name="snackbar_missing_overlay">Please allow Display over other apps first.</string>
+    <string name="snackbar_missing_usage">Please allow Usage Access so foreground detection works.</string>
+    <string name="snackbar_missing_package">Enter a valid target package name (or enable Test Preview Mode).</string>
+    <string name="snackbar_package_saved">Target package name saved.</string>
+    <string name="snackbar_service_started">Floating panel monitoring started.</string>
+    <string name="snackbar_service_stopped">Floating panel stopped.</string>
+
+    <!-- Floating Overlay Panel -->
+    <string name="overlay_title">QUOTEX PANEL</string>
+    <string name="overlay_signal_label">STATUS</string>
+    <string name="overlay_signal_wait">WAIT</string>
+    <string name="overlay_signal_disclaimer">Local timer only • No signal engine</string>
+    <string name="overlay_timer_label">LOCAL 60S COUNTDOWN</string>
+    <string name="overlay_target_badge">TARGET: %1$s</string>
+    <string name="overlay_preview_badge">PREVIEW MODE</string>
+    <string name="cd_drag_panel">Drag floating panel</string>
+    <string name="cd_collapse_panel">Collapse floating panel</string>
+    <string name="cd_expand_panel">Expand floating panel</string>
+    <string name="cd_close_panel">Close floating panel</string>
+    <string name="cd_play_pause_timer">Start or pause local timer</string>
+    <string name="cd_reset_timer">Reset 60 second timer</string>
+
+    <!-- Foreground Notification -->
+    <string name="notif_channel_name">Floating Panel Monitor</string>
+    <string name="notif_channel_desc">Shows when foreground monitoring for the floating panel is active.</string>
+    <string name="notif_title_active">Quotex Panel Monitoring Active</string>
+    <string name="notif_text_waiting">Waiting for %1$s in foreground</string>
+    <string name="notif_text_visible">Panel visible above %1$s</string>
+    <string name="notif_text_preview">Test preview mode active</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Guide & Limitations Screen -->
+    <string name="guide_intro_title">How It Works &amp; Honest Limits</string>
+    <string name="guide_intro_body">This app provides a clean draggable overlay with a local 60-second countdown when your chosen app is open on screen.</string>
+    <string name="guide_steps_title">Setup Steps</string>
+    <string name="guide_step_1">1. Allow Display over other apps permission.</string>
+    <string name="guide_step_2">2. Allow Usage Access permission for foreground app detection.</string>
+    <string name="guide_step_3">3. Allow Notifications on Android 13+ so the service stays reliable.</string>
+    <string name="guide_step_4">4. Type the exact package name of Quotex installed on your phone and tap Start.</string>
+    <string name="guide_step_5">5. Open Quotex. The floating panel appears in front and hides when you leave.</string>
+    <string name="guide_limits_title">Important Technical Limitations</string>
+    <string name="guide_limit_1">Package name is never guessed — you must verify and enter the exact package ID yourself.</string>
+    <string name="guide_limit_2">Usage Access foreground detection can have brief OEM-dependent delays on some Android devices.</string>
+    <string name="guide_limit_3">The 60-second countdown is strictly a local device timer, not synchronized with Quotex server candles.</string>
+    <string name="guide_limit_4">No BUY/SELL signal engine, OTC live feed, or candle OCR is included. The panel always shows WAIT.</string>
+    <string name="guide_limit_5">Android overlays cannot read protected internal data or market feeds from other apps.</string>
+</resources>

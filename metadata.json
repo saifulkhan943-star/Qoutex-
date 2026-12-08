@@ -1,0 +1,6 @@
+{
+  "name": "Quotex Panel",
+  "description": "Floating companion overlay panel with foreground app detection, drag/collapse controls, and a 60-second local countdown timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
